@@ -68,6 +68,11 @@
     xkb.layout = "latam";  # use "us" for a US keyboard layout
 
     windowManager.qtile.enable = true;
+    # Alt (mod1) as Qtile's modifier instead of Super (mod4): inside a VM the
+    # host desktop usually grabs the Super key. Installed as
+    # /etc/xdg/qtile/config.py; delete ~/.config/qtile/config.py so Qtile
+    # picks this file over a per-user copy.
+    windowManager.qtile.configFile = ./qtile-config.py;
     # Extra Python packages for Qtile's own Python environment (widgets that
     # import them, or the qtile-extras collection):
     # windowManager.qtile.extraPackages = python3Packages: [ python3Packages.qtile-extras ];
