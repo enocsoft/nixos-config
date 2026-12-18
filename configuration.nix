@@ -152,7 +152,7 @@
     arandr        # monitor layout GUI
     flameshot     # screenshots
     xclip
-    xorg.xrandr
+    xrandr
     # desktop bits
     pavucontrol
     playerctl
@@ -165,11 +165,11 @@
 
   # ------------------------------------------------------------------------ Fonts
   fonts = {
-    enableDefaultFonts = true;
+    enableDefaultPackages = true;
     packages = with pkgs; [
       nerd-fonts.jetbrains-mono
       noto-fonts
-      noto-fonts-emoji
+      noto-fonts-color-emoji
     ];
     fontconfig.defaultFonts = {
       sansSerif = [ "Noto Sans" ];
